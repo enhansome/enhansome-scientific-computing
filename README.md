@@ -25,13 +25,13 @@ them.
 ## Basic linear algebra
 
 * [OpenBLAS](https://www.openblas.net) - Optimized BLAS library based on GotoBLAS2.
-  (C and Assembly, BSD, [GitHub](https://github.com/OpenMathLib/OpenBLAS) ⭐ 7,702 | 🐛 135 | 🌐 C | 📅 2026-11-27)
+  (C and Assembly, BSD, [GitHub](https://github.com/OpenMathLib/OpenBLAS) ⭐ 7,703 | 🐛 135 | 🌐 C | 📅 2026-11-27)
 * [BLIS](https://github.com/flame/blis) ⭐ 2,712 | 🐛 140 | 🌐 C | 📅 2026-10-06 - High-performance BLAS-like dense linear algebra libraries.
   (C, BSD, GitHub)
 * [BLAS](https://netlib.org/blas/) - Standard building blocks for performing basic vector and matrix operations.
-  (Fortran, public domain, [GitHub](https://github.com/Reference-LAPACK/lapack/tree/master/BLAS) ⭐ 1,927 | 🐛 174 | 🌐 Fortran | 📅 2026-11-28)
+  (Fortran, public domain, [GitHub](https://github.com/Reference-LAPACK/lapack/tree/master/BLAS) ⭐ 1,927 | 🐛 171 | 🌐 Fortran | 📅 2026-11-30)
 * [LAPACK](https://netlib.org/lapack/) - Routines for solving systems of linear equations, linear least-squares, eigenvalue problems, etc.
-  (Fortran, BSD, [GitHub](https://github.com/Reference-LAPACK/lapack) ⭐ 1,927 | 🐛 174 | 🌐 Fortran | 📅 2026-11-28)
+  (Fortran, BSD, [GitHub](https://github.com/Reference-LAPACK/lapack) ⭐ 1,927 | 🐛 171 | 🌐 Fortran | 📅 2026-11-30)
 * [Ginkgo](https://ginkgo-project.github.io/) - High-performance manycore linear algebra library, focus on sparse systems.
   (C++, BSD, [GitHub](https://github.com/ginkgo-project/ginkgo) ⭐ 637 | 🐛 197 | 🌐 C++ | 📅 2026-11-27)
 * [Eigen](https://libeigen.gitlab.io/) - C++ template library for linear algebra.
@@ -42,9 +42,9 @@ them.
 ## Multi-purpose toolkits
 
 * [NumPy](https://numpy.org/) - Fundamental package needed for scientific computing with Python.
-  (Python, BSD, [GitHub](https://github.com/numpy/numpy) ⭐ 33,532 | 🐛 2,270 | 🌐 Python | 📅 2026-11-28)
+  (Python, BSD, [GitHub](https://github.com/numpy/numpy) ⭐ 33,553 | 🐛 2,271 | 🌐 Python | 📅 2026-11-30)
 * [SciPy](https://scipy.org) - Python modules for statistics, optimization, integration, linear algebra, etc.
-  (Python, mostly BSD, [GitHub](https://github.com/scipy/scipy/) ⭐ 15,262 | 🐛 1,959 | 🌐 Python | 📅 2026-11-28)
+  (Python, mostly BSD, [GitHub](https://github.com/scipy/scipy/) ⭐ 15,266 | 🐛 1,976 | 🌐 Python | 📅 2026-11-29)
 * [DifferentialEquations.jl](https://docs.sciml.ai/DiffEqDocs/stable/) - Toolbox for solving different types of differential equations numerically. (Julia, MIT, [GitHub](https://github.com/SciML/DifferentialEquations.jl) ⭐ 3,188 | 🐛 117 | 🌐 Julia | 📅 2026-10-17)
 * [PETSc](https://petsc.org/release/) - Parallel solution of scientific applications modeled by PDEs.
   (C, 2-clause BSD, [GitLab](https://gitlab.com/petsc/petsc))
@@ -54,18 +54,18 @@ them.
 ## Finite Elements
 
 * [MOOSE](https://mooseframework.inl.gov/) - Multiphysics Object Oriented Simulation Environment.
-  (C++, LGPL 2.1, [GitHub](https://github.com/idaholab/moose) ⭐ 2,421 | 🐛 2,924 | 🌐 C++ | 📅 2026-11-28)
+  (C++, LGPL 2.1, [GitHub](https://github.com/idaholab/moose) ⭐ 2,422 | 🐛 2,925 | 🌐 C++ | 📅 2026-11-28)
 * [MFEM](https://mfem.org) - Free, lightweight, scalable C++ library for finite element methods.
-  (C++, BSD-3-Clause, [GitHub](https://github.com/mfem/mfem) ⭐ 2,303 | 🐛 302 | 🌐 C++ | 📅 2026-11-28)
+  (C++, BSD-3-Clause, [GitHub](https://github.com/mfem/mfem) ⭐ 2,303 | 🐛 301 | 🌐 C++ | 📅 2026-11-29)
 * [deal.II](https://dealii.org) - Software library supporting the creation of finite element codes.
-  (C++, LGPL 2.1, [GitHub](https://github.com/dealii/dealii) ⭐ 1,765 | 🐛 536 | 🌐 C++ | 📅 2026-11-28)
+  (C++, LGPL 2.1, [GitHub](https://github.com/dealii/dealii) ⭐ 1,765 | 🐛 535 | 🌐 C++ | 📅 2026-11-30)
 * [SfePy](https://sfepy.org) - Simple Finite Elements in Python.
-  (Python, BSD, [GitHub](https://github.com/sfepy/sfepy) ⭐ 849 | 🐛 80 | 🌐 Python | 📅 2026-11-28)
+  (Python, BSD, [GitHub](https://github.com/sfepy/sfepy) ⭐ 850 | 🐛 80 | 🌐 Python | 📅 2026-11-28)
 * [libMesh](https://libmesh.github.io) - Framework for the numerical simulation of PDEs using unstructured discretizations.
   (C++, LGPL 2.1, [GitHub](https://github.com/libMesh/libmesh) ⭐ 766 | 🐛 343 | 🌐 C | 📅 2026-11-26)
 * [Firedrake](https://www.firedrakeproject.org) - Automated system for the solution of PDEs using the finite element method.
-  (Python, LGPL 3, [GitHub](https://github.com/firedrakeproject/firedrake) ⭐ 687 | 🐛 497 | 🌐 Python | 📅 2026-11-28)
-* [scikit-fem](https://github.com/kinnala/scikit-fem) ⭐ 681 | 🐛 7 | 🌐 Python | 📅 2026-11-28 - Simple finite element assemblers.
+  (Python, LGPL 3, [GitHub](https://github.com/firedrakeproject/firedrake) ⭐ 687 | 🐛 498 | 🌐 Python | 📅 2026-11-30)
+* [scikit-fem](https://github.com/kinnala/scikit-fem) ⭐ 682 | 🐛 9 | 🌐 Python | 📅 2026-11-29 - Simple finite element assemblers.
   (Python, BSD/GPL, GitHub)
 * [Netgen/NGSolve](https://ngsolve.org) - High performance multiphysics finite element software.
   (C++, LGPL 2.1, [GitHub](https://github.com/NGSolve/netgen) ⭐ 407 | 🐛 117 | 🌐 C++ | 📅 2026-11-28)
@@ -81,17 +81,17 @@ them.
 ### Triangular and tetrahedral meshing
 
 * [CGAL](https://www.cgal.org) - Algorithms for computational geometry.
-  (C++, mixed LGPL/GPL, [GitHub](https://github.com/CGAL/cgal) ⭐ 6,147 | 🐛 727 | 🌐 C++ | 📅 2026-11-25)
+  (C++, mixed LGPL/GPL, [GitHub](https://github.com/CGAL/cgal) ⭐ 6,147 | 🐛 729 | 🌐 C++ | 📅 2026-11-25)
 * [trimesh](https://trimesh.org) - Loading and using triangular meshes with an emphasis on watertight surfaces.
   (Python, MIT, [GitHub](https://github.com/mikedh/trimesh) ⭐ 3,733 | 🐛 487 | 🌐 Python | 📅 2026-11-23)
-* [pygmsh](https://github.com/nschloe/pygmsh) ⭐ 976 | 🐛 60 | 🌐 Python | 📅 2023-10-04 - Python interface for Gmsh.
+* [pygmsh](https://github.com/nschloe/pygmsh) ⭐ 977 | 🐛 60 | 🌐 Python | 📅 2023-10-04 - Python interface for Gmsh.
   (Python, GPL 3, GitHub)
 * [TetWild](https://arxiv.org/abs/1908.03581) - Generate tetrahedral meshes for triangular surface meshes.
   (C++, GPL 3, [GitHub](https://github.com/Yixin-Hu/TetWild) ⭐ 725 | 🐛 31 | 🌐 C++ | 📅 2023-04-27)
 * [pygalmesh](https://github.com/meshpro/pygalmesh) ⭐ 668 | 🐛 33 | 🌐 C++ | 📅 2024-07-22 - Python interface for CGAL's 3D meshing capabilities.
   (Python, GPL 3, GitHub)
 * [fTetWild](https://arxiv.org/abs/1908.03581) - Same as TetWild, but faster.
-  (C++, MPL 2, [GitHub](https://github.com/wildmeshing/fTetWild) ⭐ 616 | 🐛 39 | 🌐 C++ | 📅 2026-09-23)
+  (C++, MPL 2, [GitHub](https://github.com/wildmeshing/fTetWild) ⭐ 616 | 🐛 40 | 🌐 C++ | 📅 2026-09-23)
 * [MeshPy](https://mathema.tician.de/software/meshpy/) - Quality triangular and tetrahedral mesh generation.
   (Python, MIT, [GitHub](https://github.com/inducer/meshpy) ⭐ 589 | 🐛 19 | 🌐 C++ | 📅 2026-11-02)
 * [TriWild](https://cims.nyu.edu/gcl/papers/2019-TriWild.pdf) - Robust triangulation with curve constraints.
@@ -116,7 +116,7 @@ them.
 
 ### Mesh tools
 
-* [meshio](https://github.com/nschloe/meshio) ⭐ 2,349 | 🐛 263 | 🌐 Python | 📅 2024-07-23 - I/O for various mesh formats, file conversion.
+* [meshio](https://github.com/nschloe/meshio) ⭐ 2,350 | 🐛 263 | 🌐 Python | 📅 2024-07-23 - I/O for various mesh formats, file conversion.
   (Python, MIT, GitHub)
 * [pmp-library](https://www.pmp-library.org/) - Polygon mesh processing library.
   (C++, MIT with Employer Disclaimer, [GitHub](https://github.com/pmp-library/pmp-library/) ⭐ 1,515 | 🐛 17 | 🌐 C++ | 📅 2026-11-21)
@@ -132,20 +132,20 @@ them.
 ## Data formats
 
 * [Zarr](https://zarr.readthedocs.io/en/stable/) - Format for the storage of chunked, compressed, N-dimensional arrays.
-  (Python, MIT, [GitHub](https://github.com/zarr-developers/zarr-python) ⭐ 2,095 | 🐛 478 | 🌐 Python | 📅 2026-11-26)
+  (Python, MIT, [GitHub](https://github.com/zarr-developers/zarr-python) ⭐ 2,096 | 🐛 477 | 🌐 Python | 📅 2026-11-29)
 * [HDF5](https://www.hdfgroup.org/solutions/hdf5/) - Data model, library, and file format for storing and managing data.
-  (C/Fortran, BSD, [GitHub](https://github.com/HDFGroup/hdf5) ⭐ 1,010 | 🐛 385 | 🌐 C | 📅 2026-11-26)
+  (C/Fortran, BSD, [GitHub](https://github.com/HDFGroup/hdf5) ⭐ 1,011 | 🐛 386 | 🌐 C | 📅 2026-11-26)
 * [NetCDF](https://www.unidata.ucar.edu/software/netcdf) - Software libraries and data formats for array-oriented scientific data.
   (C/C++/Fortran/Java/Python, [custom open-source
   license](https://www.unidata.ucar.edu/software/netcdf/licensing),
-  [GitHub](https://github.com/Unidata/netcdf-c/) ⭐ 608 | 🐛 290 | 🌐 C | 📅 2026-11-19)
+  [GitHub](https://github.com/Unidata/netcdf-c/) ⭐ 609 | 🐛 291 | 🌐 C | 📅 2026-11-19)
 * [XDMF](https://xdmf.org/) - eXtensible Data Model and Format for data from High Performance Computing codes.
   (C++, [GitLab](https://gitlab.kitware.com/xdmf/xdmf))
 
 ## Sparse linear solvers
 
 * [hypre](https://computing.llnl.gov/projects/hypre-scalable-linear-solvers-multigrid-methods) - Library of high-performance preconditioners and solvers.
-  (C, Apache 2.0/MIT, [GitHub](https://github.com/hypre-space/hypre) ⭐ 882 | 🐛 177 | 🌐 C | 📅 2026-11-29)
+  (C, Apache 2.0/MIT, [GitHub](https://github.com/hypre-space/hypre) ⭐ 883 | 🐛 178 | 🌐 C | 📅 2026-11-29)
 * [PyAMG](https://pyamg.readthedocs.io/en/latest/) - Algebraic Multigrid Solvers in Python.
   (Python, MIT, [GitHub](https://github.com/pyamg/pyamg) ⭐ 663 | 🐛 37 | 🌐 Python | 📅 2026-11-12)
 * [SuperLU](https://portal.nersc.gov/project/sparse/superlu/) - Direct solution of large, sparse, nonsymmetric systems of linear equations.
@@ -154,13 +154,13 @@ them.
 ## Visualization
 
 * [F3D](https://f3d.app/) - Cross-platform, fast, and minimalist 3D viewer with scientific visualization tools.
-  (C++, BSD, [GitHub](https://github.com/f3d-app/f3d) ⭐ 5,117 | 🐛 325 | 🌐 C++ | 📅 2026-11-29)
+  (C++, BSD, [GitHub](https://github.com/f3d-app/f3d) ⭐ 5,119 | 🐛 327 | 🌐 C++ | 📅 2026-11-29)
 * [PyVista](https://docs.pyvista.org/) - 3D plotting and mesh analysis through a streamlined interface for VTK.
-  (Python, MIT, [GitHub](https://github.com/pyvista/pyvista) ⭐ 3,886 | 🐛 534 | 🌐 Python | 📅 2026-11-25)
+  (Python, MIT, [GitHub](https://github.com/pyvista/pyvista) ⭐ 3,887 | 🐛 534 | 🌐 Python | 📅 2026-11-25)
 * [vedo](https://vedo.embl.es) - Library for scientific analysis and visualization of 3D objects based on VTK.
-  (Python, MIT, [GitHub](https://github.com/marcomusy/vedo) ⭐ 2,275 | 🐛 167 | 🌐 Python | 📅 2026-11-26)
+  (Python, MIT, [GitHub](https://github.com/marcomusy/vedo) ⭐ 2,276 | 🐛 167 | 🌐 Python | 📅 2026-11-26)
 * [Polyscope](https://polyscope.run/) - Viewer and user interface for 3D geometry processing.
-  (C++, MIT, [GitHub](https://github.com/nmwsharp/polyscope) ⭐ 2,231 | 🐛 126 | 🌐 C++ | 📅 2026-11-28)
+  (C++, MIT, [GitHub](https://github.com/nmwsharp/polyscope) ⭐ 2,232 | 🐛 126 | 🌐 C++ | 📅 2026-11-28)
 * [Mayavi](https://docs.enthought.com/mayavi/mayavi/) - 3D scientific data visualization and plotting in Python.
   (Python, BSD, [GitHub](https://github.com/enthought/mayavi) ⭐ 1,416 | 🐛 455 | 🌐 Python | 📅 2026-11-23)
 * [yt](https://yt-project.org/) - Toolkit for analysis and visualization of volumetric data.
@@ -176,18 +176,18 @@ them.
 ## Other libraries and tools
 
 * [cvxpy](https://www.cvxpy.org/) - Modeling language for convex optimization problems.
-  (Python, Apache 2.0, [GitHub](https://github.com/cvxpy/cvxpy) ⭐ 6,407 | 🐛 163 | 🌐 C++ | 📅 2026-11-29)
+  (Python, Apache 2.0, [GitHub](https://github.com/cvxpy/cvxpy) ⭐ 6,413 | 🐛 168 | 🌐 C++ | 📅 2026-11-29)
 * [FFTW](http://www.fftw.org) - Discrete Fourier transforms in one or more dimensions, of arbitrary input size, real and complex.
   (C, GPL2, [GitHub](https://github.com/FFTW/fftw3) ⭐ 3,119 | 🐛 194 | 🌐 C | 📅 2026-10-17)
 * [PyWavelets](https://pywavelets.readthedocs.io/en/latest/) - Wavelet transforms in Python.
-  (Python, MIT, [GitHub](https://github.com/PyWavelets/pywt) ⭐ 2,414 | 🐛 101 | 🌐 Python | 📅 2026-11-14)
+  (Python, MIT, [GitHub](https://github.com/PyWavelets/pywt) ⭐ 2,415 | 🐛 103 | 🌐 Python | 📅 2026-11-14)
 * [OpenFOAM](https://www.openfoam.com) - Free, open source CFD (computational fluid dynamics) software.
-  (C++, GPL 3, [GitHub](https://github.com/OpenFOAM/OpenFOAM-dev) ⭐ 2,332 | 🐛 8 | 🌐 C++ | 📅 2026-11-27)
+  (C++, GPL 3, [GitHub](https://github.com/OpenFOAM/OpenFOAM-dev) ⭐ 2,334 | 🐛 8 | 🌐 C++ | 📅 2026-11-27)
 * [pyGAM](https://pygam.readthedocs.io/en/latest/) - Generalized Additive Models in Python.
   (Python, Apache 2.0, [GitHub](https://github.com/dswah/pyGAM) ⭐ 1,025 | 🐛 243 | 🌐 Python | 📅 2026-04-21)
 * [Qhull](http://www.qhull.org) - Convex hull, Delaunay triangulation, Voronoi diagram, halfspace intersection about a point, etc.
   (C/C++, [custom open source license](http://www.qhull.org/COPYING.txt),
-  [GitHub](https://github.com/qhull/qhull/) ⭐ 830 | 🐛 31 | 🌐 C | 📅 2025-09-07)
+  [GitHub](https://github.com/qhull/qhull/) ⭐ 831 | 🐛 31 | 🌐 C | 📅 2025-09-07)
 * [quadpy](https://github.com/sigma-py/quadpy) ⭐ 786 | 🐛 31 | 📅 2026-05-18 - Numerical integration (quadrature, cubature) in Python.
   (Python, proprietary, GitHub)
 * [Dedalus](https://dedalus-project.org/) - Solve partial differential equations with spectral methods.
@@ -201,13 +201,13 @@ them.
 * [PyGMO](https://esa.github.io/pygmo/) - Massively parallel optimization.
   (Python/C++, MPL 2, [GitHub](https://github.com/esa/pygmo2) ⭐ 548 | 🐛 33 | 🌐 C++ | 📅 2026-10-05)
 * [pyMOR](https://pymor.org/) - Model Order Reduction with Python.
-  (Python, 2-clause BSD, [GitHub](https://github.com/pymor/pymor/) ⭐ 351 | 🐛 144 | 🌐 Python | 📅 2026-11-28)
+  (Python, 2-clause BSD, [GitHub](https://github.com/pymor/pymor/) ⭐ 352 | 🐛 144 | 🌐 Python | 📅 2026-11-29)
 * [shenfun](https://shenfun.readthedocs.io/en/latest/) - High-performance Python library for the spectral Galerkin method.
   (Python, BSD-2, [GitHub](https://github.com/spectralDNS/shenfun) ⭐ 232 | 🐛 29 | 🌐 Python | 📅 2026-10-14)
 * [orthopy](https://github.com/sigma-py/orthopy) ⭐ 192 | 🐛 8 | 📅 2026-11-09 - Compute orthogonal polynomials efficiently.
   (Python, proprietary, GitHub)
 * [NFFT](https://www-user.tu-chemnitz.de/~potts/nfft/) - Nonequispaced fast Fourier transform.
-  (C/MATLAB, GPL 2, [GitHub](https://github.com/NFFT/nfft) ⭐ 190 | 🐛 31 | 🌐 C | 📅 2026-11-25)
+  (C/MATLAB, GPL 2, [GitHub](https://github.com/NFFT/nfft) ⭐ 190 | 🐛 33 | 🌐 C | 📅 2026-11-29)
 * [HPDDM](https://github.com/hpddm/hpddm) ⭐ 162 | 🐛 1 | 🌐 C++ | 📅 2026-11-27 - High-performance unified framework for domain decomposition methods.
   (C++, LGPL 3, GitHub)
 * [PyDMD](https://github.com/mathLab/PyDMD) ⭐ 130 | 🐛 0 | 🌐 Python | 📅 2025-03-06 - Dynamic Mode Decomposition (DMD) in Python.
@@ -235,4 +235,4 @@ them.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
